@@ -2,928 +2,9 @@ BEGIN:VCALENDAR
 PRODID:-//eluceo/ical//2.0/EN
 VERSION:2.0
 CALSCALE:GREGORIAN
-X-WR-CALNAME:Spa le Finlandais / Francois / GitHub
-X-WR-TIMEZONE:America/Toronto
 BEGIN:VEVENT
-UID:schedule_1833_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261001T100000
-DTEND:20261001T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1834_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261001T130000
-DTEND:20261001T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1837_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261002T100000
-DTEND:20261002T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1838_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261002T130000
-DTEND:20261002T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1839_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261002T160000
-DTEND:20261002T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1840_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n💲 Monetary: $8\n⭐ Points: 10\n\nExported from Indyzen
-  Calendar
-DTSTART:20261002T190000
-DTEND:20261002T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1842_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n💲 Monetary: $8\n⭐ Points: 10\n\nExported from Indyzen
-  Calendar
-DTSTART:20261003T130000
-DTEND:20261003T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1843_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n💲 Monetary: $8\n⭐ Points: 10\n\nExported from Indyzen
-  Calendar
-DTSTART:20261003T160000
-DTEND:20261003T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1844_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n💲 Monetary: $8\n⭐ Points: 20\n\nExported from Indyzen
-  Calendar
-DTSTART:20261003T190000
-DTEND:20261003T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1845_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n💲 Monetary: $8\n⭐ Points: 10\n\nExported from Indyzen
-  Calendar
-DTSTART:20261004T100000
-DTEND:20261004T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1846_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n💲 Monetary: $8\n⭐ Points: 10\n\nExported from Indyzen
-  Calendar
-DTSTART:20261004T130000
-DTEND:20261004T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1847_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n💲 Monetary: $5\n⭐ Points: 10\n\nExported from Indyzen
-  Calendar
-DTSTART:20261004T160000
-DTEND:20261004T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1849_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261005T100000
-DTEND:20261005T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1850_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261005T130000
-DTEND:20261005T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1851_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261005T160000
-DTEND:20261005T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1853_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261006T100000
-DTEND:20261006T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1854_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261006T130000
-DTEND:20261006T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1861_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261008T100000
-DTEND:20261008T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1862_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261008T130000
-DTEND:20261008T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1865_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261009T100000
-DTEND:20261009T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1866_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261009T130000
-DTEND:20261009T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1875_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261011T160000
-DTEND:20261011T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1876_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261011T190000
-DTEND:20261011T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1887_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261014T160000
-DTEND:20261014T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1888_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261014T190000
-DTEND:20261014T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1889_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261015T100000
-DTEND:20261015T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1890_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261015T130000
-DTEND:20261015T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1893_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261016T100000
-DTEND:20261016T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1894_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261016T130000
-DTEND:20261016T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1895_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261016T160000
-DTEND:20261016T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1896_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261016T190000
-DTEND:20261016T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1898_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261017T130000
-DTEND:20261017T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1899_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261017T160000
-DTEND:20261017T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1900_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261017T190000
-DTEND:20261017T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1901_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261018T100000
-DTEND:20261018T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1902_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261018T130000
-DTEND:20261018T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1903_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261018T160000
-DTEND:20261018T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1905_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261019T100000
-DTEND:20261019T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1906_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261019T130000
-DTEND:20261019T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1907_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261019T160000
-DTEND:20261019T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1913_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261021T100000
-DTEND:20261021T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1914_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261021T130000
-DTEND:20261021T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1917_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261022T100000
-DTEND:20261022T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1918_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261022T130000
-DTEND:20261022T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1923_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261023T160000
-DTEND:20261023T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1924_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261023T190000
-DTEND:20261023T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1925_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261024T100000
-DTEND:20261024T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1926_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261024T130000
-DTEND:20261024T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1927_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261024T160000
-DTEND:20261024T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1928_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261024T190000
-DTEND:20261024T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1929_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261025T100000
-DTEND:20261025T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1930_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261025T130000
-DTEND:20261025T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1931_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261025T160000
-DTEND:20261025T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_1932_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261025T190000
-DTEND:20261025T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2001_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261112T100000
-DTEND:20261112T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2002_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261112T130000
-DTEND:20261112T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2006_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261113T130000
-DTEND:20261113T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2007_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261113T160000
-DTEND:20261113T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2008_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261113T190000
-DTEND:20261113T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2010_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261114T130000
-DTEND:20261114T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2011_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261114T160000
-DTEND:20261114T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2012_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261114T190000
-DTEND:20261114T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2013_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261115T100000
-DTEND:20261115T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2014_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261115T130000
-DTEND:20261115T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2015_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261115T160000
-DTEND:20261115T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2017_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261116T100000
-DTEND:20261116T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2018_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261116T130000
-DTEND:20261116T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2019_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261116T160000
-DTEND:20261116T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2020_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261116T190000
-DTEND:20261116T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2021_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261117T100000
-DTEND:20261117T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2022_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261117T130000
-DTEND:20261117T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2029_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261119T100000
-DTEND:20261119T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2030_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261119T130000
-DTEND:20261119T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2031_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261119T160000
-DTEND:20261119T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2032_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261119T190000
-DTEND:20261119T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2033_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261120T100000
-DTEND:20261120T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2034_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261120T130000
-DTEND:20261120T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2043_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261122T160000
-DTEND:20261122T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2044_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261122T190000
-DTEND:20261122T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2045_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261123T100000
-DTEND:20261123T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2046_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261123T130000
-DTEND:20261123T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2047_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261123T160000
-DTEND:20261123T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2057_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261126T100000
-DTEND:20261126T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2058_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261126T130000
-DTEND:20261126T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2061_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261127T100000
-DTEND:20261127T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2062_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261127T130000
-DTEND:20261127T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2063_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261127T160000
-DTEND:20261127T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2064_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261127T190000
-DTEND:20261127T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2066_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261128T130000
-DTEND:20261128T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2067_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261128T160000
-DTEND:20261128T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2068_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 19:00-22:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261128T190000
-DTEND:20261128T220000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2069_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261129T100000
-DTEND:20261129T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2070_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
-  Calendar
-DTSTART:20261129T130000
-DTEND:20261129T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2071_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
- lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
-  Calendar
-DTSTART:20261129T160000
-DTEND:20261129T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2073_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 10:00-13:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261130T100000
-DTEND:20261130T130000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2074_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 13:00-16:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261130T130000
-DTEND:20261130T160000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2075_1793220945
-DTSTAMP:20261028T205545Z
-SUMMARY:Availability - 16:00-19:00
-DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
- rted from Indyzen Calendar
-DTSTART:20261130T160000
-DTEND:20261130T190000
-END:VEVENT
-BEGIN:VEVENT
-UID:schedule_2079_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2079_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -931,8 +12,8 @@ DTSTART:20261201T160000
 DTEND:20261201T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2080_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2080_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n⭐ Points: 10\n\nExported from Indyzen
@@ -941,8 +22,8 @@ DTSTART:20261201T190000
 DTEND:20261201T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2089_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2089_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -950,8 +31,8 @@ DTSTART:20261204T100000
 DTEND:20261204T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2090_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2090_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -959,8 +40,8 @@ DTSTART:20261204T130000
 DTEND:20261204T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2099_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2099_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
@@ -969,8 +50,8 @@ DTSTART:20261206T160000
 DTEND:20261206T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2100_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2100_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
@@ -979,8 +60,8 @@ DTSTART:20261206T190000
 DTEND:20261206T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2101_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2101_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -988,8 +69,8 @@ DTSTART:20261207T100000
 DTEND:20261207T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2102_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2102_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -997,8 +78,8 @@ DTSTART:20261207T130000
 DTEND:20261207T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2103_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2103_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1006,8 +87,8 @@ DTSTART:20261207T160000
 DTEND:20261207T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2113_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2113_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1015,8 +96,8 @@ DTSTART:20261210T100000
 DTEND:20261210T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2114_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2114_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1024,8 +105,8 @@ DTSTART:20261210T130000
 DTEND:20261210T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2117_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2117_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1033,8 +114,8 @@ DTSTART:20261211T100000
 DTEND:20261211T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2118_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2118_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1042,8 +123,8 @@ DTSTART:20261211T130000
 DTEND:20261211T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2119_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2119_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1051,8 +132,8 @@ DTSTART:20261211T160000
 DTEND:20261211T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2120_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2120_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1061,8 +142,8 @@ DTSTART:20261211T190000
 DTEND:20261211T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2122_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2122_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1071,8 +152,8 @@ DTSTART:20261212T130000
 DTEND:20261212T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2123_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2123_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1081,8 +162,8 @@ DTSTART:20261212T160000
 DTEND:20261212T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2124_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2124_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1091,8 +172,8 @@ DTSTART:20261212T190000
 DTEND:20261212T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2125_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2125_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1101,8 +182,8 @@ DTSTART:20261213T100000
 DTEND:20261213T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2126_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2126_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1111,8 +192,8 @@ DTSTART:20261213T130000
 DTEND:20261213T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2127_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2127_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1121,8 +202,8 @@ DTSTART:20261213T160000
 DTEND:20261213T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2129_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2129_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1130,8 +211,8 @@ DTSTART:20261214T100000
 DTEND:20261214T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2130_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2130_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1139,8 +220,8 @@ DTSTART:20261214T130000
 DTEND:20261214T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2135_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2135_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1148,8 +229,8 @@ DTSTART:20261215T160000
 DTEND:20261215T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2136_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2136_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1158,8 +239,17 @@ DTSTART:20261215T190000
 DTEND:20261215T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2141_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2137_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20261216T100000
+DTEND:20261216T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2141_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1167,8 +257,8 @@ DTSTART:20261217T100000
 DTEND:20261217T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2142_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2142_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1176,8 +266,8 @@ DTSTART:20261217T130000
 DTEND:20261217T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2145_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2145_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n\nExported from Indyzen Calendar
@@ -1185,8 +275,8 @@ DTSTART:20261218T100000
 DTEND:20261218T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2146_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2146_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n\nExported from Indyzen Calendar
@@ -1194,8 +284,8 @@ DTSTART:20261218T130000
 DTEND:20261218T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2147_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2147_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1204,8 +294,8 @@ DTSTART:20261218T160000
 DTEND:20261218T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2148_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2148_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1214,8 +304,8 @@ DTSTART:20261218T190000
 DTEND:20261218T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2154_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2154_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $10\n\nExported from Indyze
@@ -1224,8 +314,8 @@ DTSTART:20261220T130000
 DTEND:20261220T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2155_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2155_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1234,8 +324,8 @@ DTSTART:20261220T160000
 DTEND:20261220T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2156_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2156_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1244,8 +334,8 @@ DTSTART:20261220T190000
 DTEND:20261220T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2159_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2159_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1254,8 +344,8 @@ DTSTART:20261221T160000
 DTEND:20261221T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2160_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2160_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1264,8 +354,8 @@ DTSTART:20261221T190000
 DTEND:20261221T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2163_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2163_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1274,8 +364,8 @@ DTSTART:20261222T160000
 DTEND:20261222T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2164_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2164_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1284,8 +374,8 @@ DTSTART:20261222T190000
 DTEND:20261222T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2173_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2173_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1294,8 +384,8 @@ DTSTART:20261225T100000
 DTEND:20261225T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2174_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2174_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1304,8 +394,18 @@ DTSTART:20261225T130000
 DTEND:20261225T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2178_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2175_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
+ n Calendar
+DTSTART:20261225T160000
+DTEND:20261225T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2178_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1314,8 +414,8 @@ DTSTART:20261226T130000
 DTEND:20261226T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2179_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2179_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1324,8 +424,8 @@ DTSTART:20261226T160000
 DTEND:20261226T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2180_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2180_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1334,8 +434,8 @@ DTSTART:20261226T190000
 DTEND:20261226T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2182_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2182_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1344,8 +444,8 @@ DTSTART:20261227T130000
 DTEND:20261227T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2183_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2183_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1354,8 +454,8 @@ DTSTART:20261227T160000
 DTEND:20261227T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2184_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2184_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1364,8 +464,8 @@ DTSTART:20261227T190000
 DTEND:20261227T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2186_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2186_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1374,8 +474,8 @@ DTSTART:20261228T130000
 DTEND:20261228T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2187_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2187_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1384,8 +484,8 @@ DTSTART:20261228T160000
 DTEND:20261228T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2188_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2188_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1394,8 +494,8 @@ DTSTART:20261228T190000
 DTEND:20261228T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2189_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2189_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1404,8 +504,8 @@ DTSTART:20261229T100000
 DTEND:20261229T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2190_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2190_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1414,8 +514,8 @@ DTSTART:20261229T130000
 DTEND:20261229T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2191_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2191_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1424,8 +524,8 @@ DTSTART:20261229T160000
 DTEND:20261229T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2192_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2192_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1434,8 +534,8 @@ DTSTART:20261229T190000
 DTEND:20261229T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2198_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2198_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1444,8 +544,8 @@ DTSTART:20261231T130000
 DTEND:20261231T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2199_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2199_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1454,8 +554,8 @@ DTSTART:20261231T160000
 DTEND:20261231T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2200_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2200_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1464,8 +564,8 @@ DTSTART:20261231T190000
 DTEND:20261231T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2201_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2201_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1474,8 +574,8 @@ DTSTART:20270101T100000
 DTEND:20270101T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2202_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2202_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1484,8 +584,8 @@ DTSTART:20270101T130000
 DTEND:20270101T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2203_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2203_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1494,8 +594,8 @@ DTSTART:20270101T160000
 DTEND:20270101T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2204_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2204_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1504,8 +604,8 @@ DTSTART:20270101T190000
 DTEND:20270101T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2206_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2206_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1514,8 +614,8 @@ DTSTART:20270102T130000
 DTEND:20270102T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2207_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2207_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1524,8 +624,8 @@ DTSTART:20270102T160000
 DTEND:20270102T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2208_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2208_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $15\n\nExported from Indyze
@@ -1534,8 +634,8 @@ DTSTART:20270102T190000
 DTEND:20270102T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2210_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2210_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
@@ -1544,8 +644,8 @@ DTSTART:20270103T130000
 DTEND:20270103T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2211_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2211_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1554,8 +654,8 @@ DTSTART:20270103T160000
 DTEND:20270103T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2212_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2212_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1564,8 +664,8 @@ DTSTART:20270103T190000
 DTEND:20270103T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2217_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2217_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n\nExported from Indyzen Calendar
@@ -1573,8 +673,8 @@ DTSTART:20270105T100000
 DTEND:20270105T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2218_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2218_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n\nExported from Indyzen Calendar
@@ -1582,8 +682,8 @@ DTSTART:20270105T130000
 DTEND:20270105T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2221_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2221_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n\nExported from Indyzen Calendar
@@ -1591,8 +691,8 @@ DTSTART:20270106T100000
 DTEND:20270106T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2222_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2222_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n\nExported from Indyzen Calendar
@@ -1600,8 +700,8 @@ DTSTART:20270106T130000
 DTEND:20270106T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2223_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2223_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n💲 Monetary: $5\n\nExported from Indyzen Calendar
@@ -1609,8 +709,8 @@ DTSTART:20270106T160000
 DTEND:20270106T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2229_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2229_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1619,8 +719,8 @@ DTSTART:20270108T100000
 DTEND:20270108T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2230_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2230_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1629,8 +729,8 @@ DTSTART:20270108T130000
 DTEND:20270108T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2231_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2231_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1639,8 +739,8 @@ DTSTART:20270108T160000
 DTEND:20270108T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2232_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2232_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1649,8 +749,8 @@ DTSTART:20270108T190000
 DTEND:20270108T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2234_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2234_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1659,8 +759,8 @@ DTSTART:20270109T130000
 DTEND:20270109T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2235_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2235_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1669,8 +769,8 @@ DTSTART:20270109T160000
 DTEND:20270109T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2236_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2236_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1679,8 +779,8 @@ DTSTART:20270109T190000
 DTEND:20270109T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2237_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2237_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1689,8 +789,8 @@ DTSTART:20270110T100000
 DTEND:20270110T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2238_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2238_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1699,8 +799,8 @@ DTSTART:20270110T130000
 DTEND:20270110T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2239_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2239_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1709,8 +809,8 @@ DTSTART:20270110T160000
 DTEND:20270110T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2241_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2241_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1718,8 +818,8 @@ DTSTART:20270111T100000
 DTEND:20270111T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2242_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2242_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1727,8 +827,8 @@ DTSTART:20270111T130000
 DTEND:20270111T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2245_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2245_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1736,8 +836,8 @@ DTSTART:20270112T100000
 DTEND:20270112T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2246_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2246_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1745,8 +845,8 @@ DTSTART:20270112T130000
 DTEND:20270112T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2249_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2249_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1754,8 +854,8 @@ DTSTART:20270113T100000
 DTEND:20270113T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2250_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2250_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1763,8 +863,8 @@ DTSTART:20270113T130000
 DTEND:20270113T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2257_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2257_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 10:00-13:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1772,8 +872,8 @@ DTSTART:20270115T100000
 DTEND:20270115T130000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2258_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2258_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 13:00-16:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
  rted from Indyzen Calendar
@@ -1781,8 +881,8 @@ DTSTART:20270115T130000
 DTEND:20270115T160000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2259_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2259_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n\nExported from Indyzen Calendar
@@ -1790,8 +890,8 @@ DTSTART:20270115T160000
 DTEND:20270115T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2260_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2260_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1800,8 +900,8 @@ DTSTART:20270115T190000
 DTEND:20270115T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2263_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2263_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1810,8 +910,8 @@ DTSTART:20270116T160000
 DTEND:20270116T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2264_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2264_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
@@ -1820,8 +920,8 @@ DTSTART:20270116T190000
 DTEND:20270116T220000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2267_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2267_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 16:00-19:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
@@ -1830,13 +930,656 @@ DTSTART:20270117T160000
 DTEND:20270117T190000
 END:VEVENT
 BEGIN:VEVENT
-UID:schedule_2268_1793220945
-DTSTAMP:20261028T205545Z
+UID:schedule_2268_1797448413
+DTSTAMP:20261216T191333Z
 SUMMARY:Availability - 19:00-22:00
 DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
  lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
   Calendar
 DTSTART:20270117T190000
 DTEND:20270117T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2269_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270118T100000
+DTEND:20270118T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2270_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270118T130000
+DTEND:20270118T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2273_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270119T100000
+DTEND:20270119T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2274_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270119T130000
+DTEND:20270119T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2281_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270121T100000
+DTEND:20270121T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2282_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270121T130000
+DTEND:20270121T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2286_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270122T130000
+DTEND:20270122T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2287_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270122T160000
+DTEND:20270122T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2288_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270122T190000
+DTEND:20270122T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2294_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270124T130000
+DTEND:20270124T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2295_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270124T160000
+DTEND:20270124T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2296_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270124T190000
+DTEND:20270124T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2310_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270128T130000
+DTEND:20270128T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2311_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270128T160000
+DTEND:20270128T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2312_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270128T190000
+DTEND:20270128T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2313_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270129T100000
+DTEND:20270129T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2314_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270129T130000
+DTEND:20270129T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2315_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270129T160000
+DTEND:20270129T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2323_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270131T160000
+DTEND:20270131T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2324_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270131T190000
+DTEND:20270131T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2325_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270201T100000
+DTEND:20270201T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2326_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270201T130000
+DTEND:20270201T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2329_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270202T100000
+DTEND:20270202T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2330_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270202T130000
+DTEND:20270202T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2337_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270204T100000
+DTEND:20270204T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2338_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270204T130000
+DTEND:20270204T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2342_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270205T130000
+DTEND:20270205T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2343_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270205T160000
+DTEND:20270205T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2344_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270205T190000
+DTEND:20270205T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2346_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270206T130000
+DTEND:20270206T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2347_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270206T160000
+DTEND:20270206T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2348_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270206T190000
+DTEND:20270206T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2350_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270207T130000
+DTEND:20270207T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2351_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270207T160000
+DTEND:20270207T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2352_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270207T190000
+DTEND:20270207T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2354_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270208T130000
+DTEND:20270208T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2355_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270208T160000
+DTEND:20270208T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2356_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270208T190000
+DTEND:20270208T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2358_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270209T130000
+DTEND:20270209T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2359_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270209T160000
+DTEND:20270209T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2360_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270209T190000
+DTEND:20270209T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2369_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270212T100000
+DTEND:20270212T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2370_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270212T130000
+DTEND:20270212T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2379_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $10\n\nExported from Indyze
+ n Calendar
+DTSTART:20270214T160000
+DTEND:20270214T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2380_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $10\n\nExported from Indyze
+ n Calendar
+DTSTART:20270214T190000
+DTEND:20270214T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2381_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270215T100000
+DTEND:20270215T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2382_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270215T130000
+DTEND:20270215T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2385_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270216T100000
+DTEND:20270216T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2386_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270216T130000
+DTEND:20270216T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2393_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 10:00-13:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270218T100000
+DTEND:20270218T130000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2394_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270218T130000
+DTEND:20270218T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2398_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270219T130000
+DTEND:20270219T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2399_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270219T160000
+DTEND:20270219T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2400_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270219T190000
+DTEND:20270219T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2402_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270220T130000
+DTEND:20270220T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2403_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270220T160000
+DTEND:20270220T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2404_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270220T190000
+DTEND:20270220T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2406_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $8\n\nExported from Indyzen
+  Calendar
+DTSTART:20270221T130000
+DTEND:20270221T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2407_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270221T160000
+DTEND:20270221T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2408_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270221T190000
+DTEND:20270221T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2410_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270222T130000
+DTEND:20270222T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2411_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270222T160000
+DTEND:20270222T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2412_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270222T190000
+DTEND:20270222T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2414_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 13:00-16:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270223T130000
+DTEND:20270223T160000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2415_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nExpo
+ rted from Indyzen Calendar
+DTSTART:20270223T160000
+DTEND:20270223T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2416_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270223T190000
+DTEND:20270223T220000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2435_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 16:00-19:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 10\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270228T160000
+DTEND:20270228T190000
+END:VEVENT
+BEGIN:VEVENT
+UID:schedule_2436_1797448413
+DTSTAMP:20261216T191333Z
+SUMMARY:Availability - 19:00-22:00
+DESCRIPTION:Availability schedule at Indyzen\n\nDuration: 3 hour(s)\n\nAvai
+ lable bonuses:\n⭐ Points: 20\n💲 Monetary: $5\n\nExported from Indyzen
+  Calendar
+DTSTART:20270228T190000
+DTEND:20270228T220000
 END:VEVENT
 END:VCALENDAR
